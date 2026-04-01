@@ -1,0 +1,1 @@
+{"version":3,"file":"mongo-database.d.ts","sourceRoot":"","sources":["../../../src/data/mongodb/mongo-database.ts"],"names":[],"mappings":"AAEA,UAAU,OAAO;IACb,QAAQ,EAAE,MAAM,CAAC;IACjB,MAAM,EAAE,MAAM,CAAC;CAClB;AAED,qBAAa,aAAa;WACT,OAAO,CAAC,OAAO,EAAE,OAAO;CAaxC"}
